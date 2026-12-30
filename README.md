@@ -154,6 +154,11 @@ For the hottest entities, check the [timeline](TIMELINE.md). There is also a [su
 
 
 ## Datasets
+  - 2026 | [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293)
+    - Sungguk Cha.
+    - arXiv preprint arXiv:2612.30293, 2026.
+    - [AICC Bench dataset](https://huggingface.co/datasets/sungguk/aicc-bench) for evaluating when a spoken question needs a new search and whether the answer arrives in time.
+
   - 2020 | [Cast-19: A dataset for conversational information seeking](http://www.cs.cmu.edu/afs/cs.cmu.edu/Web/People/callan/Papers/sigir20-dalton.pdf) 
     - Dalton, Jeffrey, Chenyan Xiong, Vaibhav Kumar, and Jamie Callan. 
     - In Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval, 2020.
