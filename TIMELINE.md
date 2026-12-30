@@ -23,6 +23,7 @@ This is a temporary page. More advanced features like filtering, notifications, 
 
 | Date | Entity | Labels | Submitted by |
 | :---:        |     :---      |          :--- | :---: |
+| 2026-12-18   | Sungguk Cha. 2026. [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293), arXiv preprint arXiv:2612.30293. | #Draft #Dataset | S. Cha |
 | 2022-01-21   |  Hamed Zamani, Johanne R Trippas, Jeff Dalton, and Filip Radlinski. 2022. [Conversational Information Seeking: An Introduction to Conversational Search, Recommendation, and Question Answering](https://eprints.gla.ac.uk/267203/). In.: now Books.   | #Draft #Book   | S.Nobakht |
 | 2022   |  Hamed Zamani, Johanne R Trippas, Jeff Dalton, and Filip Radlinski. 2022. [Conversational Information Seeking](https://arxiv.org/abs/2201.08808), arXiv preprint arXiv:2201.08808.   | #Draft  | S.Nobakht|
 | 2022   |  Zhenduo Wang, and Qingyao Ai. 2022. [Simulating and Modeling the Risk of Conversational Search](https://dl.acm.org/doi/10.1145/3507357), arXiv preprint arXiv:2201.00235.   | #Draft | S.Nobakht|
